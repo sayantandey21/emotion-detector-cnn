@@ -15,7 +15,7 @@
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/🚀_Launch_Live_App-0F172A?style=for-the-badge&logo=streamlit&logoColor=38BDF8)](YOUR_STREAMLIT_URL)
+[![Live Demo](https://img.shields.io/badge/🚀_Launch_Live_App-0F172A?style=for-the-badge&logo=streamlit&logoColor=38BDF8)](https://emotion-detection-dey-cnn21.streamlit.app)
 [![GitHub Stars](https://img.shields.io/github/stars/sayantandey21/emotion-detector-cnn?style=for-the-badge&color=FACC15)](https://github.com/sayantandey21/emotion-detector-cnn/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/sayantandey21/emotion-detector-cnn?style=for-the-badge&color=818CF8)](https://github.com/sayantandey21/emotion-detector-cnn/commits/main)
 
